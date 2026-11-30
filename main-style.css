@@ -1,5 +1,5 @@
       body {
-        font-size: 18px;
+        font-size: 18px; /* change ot 20? */
         font-weight: 400;
         font-style: normal;
         text-align: left;
@@ -50,7 +50,7 @@
         grid-template-rows: 50% 50%;
         gap: 30px;
         padding-top: 20px;
-        height: 600px;
+        height: 600px; /* want to change to 650 */
         /* the container needs a defined height */
       }
 
