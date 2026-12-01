@@ -15,19 +15,20 @@
         text-align: left;
       }
 
+/*
       ul {
         font-weight: 600;
         list-style: none;
         margin: 0;
         padding: 0;
-        margin-top: 50px; /* was 100 before */
+        margin-top: 50px;  was 100 before
         background-color: green;
         width: 100%;
       }
 
       li {
         display: inline-block;
-        /* how to get it all the way to the right? */
+        /* how to get it all the way to the right? 
       }
 
       li:last-child {
@@ -42,7 +43,8 @@
 
       a:hover {
         color: #ffabf5;
-      }
+      }         
+*/
 
       .container {
         display: grid;

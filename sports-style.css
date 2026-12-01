@@ -15,35 +15,6 @@
         text-align: left;
       }
 
-      ul {
-        font-weight: 600;
-        list-style: none;
-        margin: 0;
-        padding: 0;
-        margin-top: 50px; /* was 100 before */
-        background-color: green;
-        width: 100%;
-      }
-
-      li {
-        display: inline-block;
-        /* how to get it all the way to the right? */
-      }
-
-      li:last-child {
-        float: right;
-        background-color: red;
-      }
-      
-      a {
-        text-decoration: none;
-        color: black;
-      }
-
-      a:hover {
-        color: #ffabf5;
-      }
-
       .container-1 {
         display: grid;
         grid-template-columns: 380px 380px 380px;
