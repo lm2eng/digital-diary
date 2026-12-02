@@ -27,14 +27,16 @@
         grid-template-columns: 380px 380px 380px;
         gap: 30px;
         height: 600px;
+        background-color: blue;
       }
       
        .container-2 {
-        display: grid;
-        grid-template-columns: 380px 380px 380px;
-        margin-top: 50px;
-        gap: 30px;
-        height: 600px;
+         display: grid;
+         grid-template-columns: 380px 380px 380px;
+         margin-top: 50px;
+         gap: 30px;
+         height: 600px;
+         background-color: red;
       }
 
       .container-3 {
