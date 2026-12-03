@@ -48,3 +48,10 @@
         width: 100%;
         border-radius: 10px;
       }
+
+      .footer {
+        margin: 0;
+        padding: 0;
+        display: block;
+        width: 100%;
+      }
