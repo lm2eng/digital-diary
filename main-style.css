@@ -5,8 +5,8 @@
         font-family: "Geist", sans-serif;
         text-align: left;
         width: 1200px;
-        /* margin-left: 120px;
-        margin-right: 120px; */
+        margin-left: 120px;
+        margin-right: 120px;
       }
 
       h1 {
@@ -49,9 +49,8 @@
         border-radius: 10px;
       }
 
-      .footer {
-        margin: 0;
-        padding: 0;
-        display: block;
-        width: 100%;
+      footer {
+        margin-top: 50px;
+        border: solid 2px black;
+        text-align: left;
       }
