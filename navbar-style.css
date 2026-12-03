@@ -18,7 +18,7 @@
         padding-left: 30px;
         margin-top: -10px;
         width: 90%;
-        list-style-type: disc;
+        list-style-type: disc; 
       }
 
       li.recommend {
@@ -46,7 +46,7 @@
       } */
 
       ul.navbar li:hover { 
-        background-color: #ffabf5;
+        background-color: #fe422c;
         border-radius: 20px;
         padding: 9px;
       }
