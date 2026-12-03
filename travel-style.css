@@ -87,6 +87,15 @@
         background-color: green;
       }
 
+      .container-4 {
+         display: grid;
+         grid-template-columns: 380px 380px 380px;
+         margin-top: 50px;
+         gap: 30px;
+         height: 530px;
+         background-color: pink;
+      }
+
       .grid-item-tall {
         grid-row: 1 / -1;
         /* span the full height */
@@ -98,10 +107,16 @@
         background-color: #D9D9D9;
       }
 
-      .grid-item-2 {
+      .grid-item {
         background-color: #D9D9D9;
         border-radius: 10px;
         height: 507px;
+      }
+
+      .grid-item-2 {
+        background-color: #D9D9D9;
+        border-radius: 10px;
+        height: 300px;
       }
 
       .grid-item-3 {
@@ -113,6 +128,6 @@
       }
 
       .grid-item img {
-        width: 99%;
+        width: 100%;
         border-radius: 10px;
       }
