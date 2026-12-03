@@ -5,6 +5,7 @@
         padding: 0;
         /* background-color: green; */
         width: 100%;
+        position: sticky;
       }
 
       ul.recommend {
