@@ -41,9 +41,9 @@
         color: black;
       }
 
-      /* a:hover {
-        background-color: #ffabf5;
-      } */
+      a:hover {
+        color: white;
+      }
 
       ul.navbar li:hover { 
         background-color: #fe422c;
