@@ -51,6 +51,6 @@
 
       footer {
         margin-top: 50px;
-        border: solid 2px black;
+        border-top: solid 2px black;
         text-align: left;
       }
