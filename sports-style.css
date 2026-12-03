@@ -30,14 +30,14 @@
         height: 650px;
         /* background-color: blue; */
       }
-      
-       .container-2 {
-         display: grid;
-         grid-template-columns: 380px 380px 380px;
-         margin-top: 50px;
-         gap: 30px;
-         height: 600px;
-         /* background-color: red; */
+
+      .container-2 {
+        display: grid;
+        grid-template-columns: 380px 380px 380px;
+        margin-top: 50px;
+        gap: 30px;
+        height: 600px;
+        /* background-color: red; */
       }
 
       .container-3 {
@@ -56,4 +56,10 @@
         width: 100%;
         border-radius: 10px;
         height: 570px;
+      }
+
+      footer {
+        margin-top: 50px;
+        border-top: solid 2px #d0d0d0;
+        text-align: left;
       }

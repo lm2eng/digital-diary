@@ -78,3 +78,9 @@
       th {
         background-color: #D9D9D9;
       }
+
+      footer {
+        margin-top: 50px;
+        border-top: solid 2px #d0d0d0;
+        text-align: left;
+      }

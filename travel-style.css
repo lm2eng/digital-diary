@@ -24,11 +24,11 @@
       }
 
       .container-1 {
-        gap: 30px; 
+        gap: 30px;
         /* height: 400px; the container needs a defined height? */
         /* background-color: red; */
       }
-      
+
       .container-2 {
         display: grid;
         grid-template-columns: 380px 380px 380px;
@@ -44,12 +44,12 @@
       }
 
       .container-4 {
-         display: grid;
-         grid-template-columns: 380px 380px 380px;
-         margin-top: 50px;
-         gap: 30px;
-         height: 530px;
-         /* background-color: pink; */
+        display: grid;
+        grid-template-columns: 380px 380px 380px;
+        margin-top: 50px;
+        gap: 30px;
+        height: 530px;
+        /* background-color: pink; */
       }
 
       /* .grid-item-tall {
@@ -80,4 +80,10 @@
       .grid-item img {
         width: 100%;
         border-radius: 10px;
+      }
+
+      footer {
+        margin-top: 50px;
+        border-top: solid 2px #d0d0d0;
+        text-align: left;
       }
