@@ -69,7 +69,8 @@
         border-collapse: collapse;
       }
 
-      th, td {
+      th,
+      td {
         text-align: center;
         padding: 10px;
         border-top: 2px solid #D9D9D9;

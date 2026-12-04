@@ -45,6 +45,18 @@
         color: blue;
       }
 
+      a:link {
+        color: #fe422c;
+      }
+
+      a:visited {
+        color: #D9D9D9;
+      }
+
+      a:active {
+        color: #fe422c;
+      }
+
       ul.navbar li:hover { 
         background-color: #fe422c;
         border-radius: 20px;
