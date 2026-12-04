@@ -53,6 +53,12 @@
         border-radius: 10px;
       }
 
+      /* AI assistance: Claude helped format the ".grid-item a:hover img" to style the hover effect so that a red border appears when hovering over albums/images */
+
+      .grid-item a:hover img {
+        border: 3px solid #fe422c;
+      }
+
       footer {
         margin-top: 50px;
         border-top: solid 2px #d0d0d0;
