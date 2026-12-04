@@ -16,6 +16,8 @@
         text-align: left;
       }
 
+      /* AI assistance: Claude helped with the CSS Grid layout. Professor also provided an AI-generated example as a reference */
+
       .container {
         display: grid;
         grid-template-columns: 380px 380px 380px;
@@ -23,7 +25,8 @@
         gap: 30px;
         padding-top: 20px;
         padding-bottom: 80px;
-        height: 650px; /* want to change to 650 */
+        height: 650px;
+        /* want to change to 650 */
         /* the container needs a defined height */
         /* background-color: green; */
       }

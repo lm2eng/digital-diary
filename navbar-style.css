@@ -1,3 +1,7 @@
+      /* AI assistance: Claude helped separate formatting of the recommendation list and navigation bar listing since they collide */
+
+      /* AI assistance: Claude helped with navbar sticky positioning */
+
       ul.navbar {
         font-weight: 600;
         list-style: none;
@@ -18,7 +22,7 @@
         padding-left: 30px;
         margin-top: -10px;
         width: 90%;
-        list-style-type: disc; 
+        list-style-type: disc;
       }
 
       li.recommend {
@@ -35,7 +39,7 @@
       ul.navbar li:last-child {
         float: right;
       }
-      
+
       a {
         text-decoration: none;
         color: black;
@@ -57,7 +61,7 @@
         color: blue;
       }
 
-      ul.navbar li:hover { 
+      ul.navbar li:hover {
         background-color: #fe422c;
         border-radius: 20px;
         padding: 9px;
