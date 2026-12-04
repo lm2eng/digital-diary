@@ -41,16 +41,16 @@
         color: black;
       }
 
-      a:hover {
-        color: blue;
-      }
-
       a:link {
         color: #fe422c;
       }
 
       a:visited {
         color: black;
+      }
+
+      a:hover {
+        color: blue;
       }
 
       a:active {
